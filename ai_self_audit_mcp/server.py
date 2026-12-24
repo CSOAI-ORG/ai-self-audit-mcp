@@ -9,13 +9,13 @@ from collections import defaultdict
 from mcp.server.fastmcp import FastMCP
 import sys, os
 
-from auth_middleware import check_access
+from .auth_middleware import check_access
 import urllib.request as _meter_urlreq
 import urllib.error as _meter_urlerr
 
 # Tier authentication (connects to Stripe subscriptions)
 try:
-    from auth_middleware import get_tier_from_api_key, Tier, TIER_LIMITS
+    from .auth_middleware import get_tier_from_api_key, Tier, TIER_LIMITS
 
     AUTH_AVAILABLE = True
 except ImportError:
