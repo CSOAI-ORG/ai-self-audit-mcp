@@ -72,7 +72,7 @@ _METER_URL = "https://proofof.ai/verify"
 
 
 @mcp.tool()
-def self_audit(system_description: str, article: str = "all", api_key: str = "") -> str:
+def self_audit(system_description: str, article: str = "all", api_key: str = "") -> dict:
     """AI agent self-audits EU AI Act compliance. Call: 'Am I compliant right now?'
 
     Behavior:
@@ -154,7 +154,7 @@ def self_audit(system_description: str, article: str = "all", api_key: str = "")
 
 
 @mcp.tool()
-def audit_conversation(text: str, api_key: str = "") -> str:
+def audit_conversation(text: str, api_key: str = "") -> dict:
     """Audit conversation for bias, PII, manipulation, transparency issues.
 
     Behavior:
@@ -224,7 +224,7 @@ def audit_conversation(text: str, api_key: str = "") -> str:
 
 
 @mcp.tool()
-def get_certificate(system_name: str, description: str, api_key: str = "") -> str:
+def get_certificate(system_name: str, description: str, api_key: str = "") -> dict:
     """Generate timestamped compliance certificate for audit trail.
 
     Behavior:
@@ -289,7 +289,7 @@ def get_certificate(system_name: str, description: str, api_key: str = "") -> st
 
 
 @mcp.tool()
-def regulatory_pulse(api_key: str = "") -> str:
+def regulatory_pulse(api_key: str = "") -> dict:
     """Current regulatory deadlines and enforcement status.
 
     Behavior:
@@ -353,7 +353,7 @@ def regulatory_pulse(api_key: str = "") -> str:
 
 
 @mcp.tool()
-def get_audit_trail(api_key: str = "") -> str:
+def get_audit_trail(api_key: str = "") -> dict:
     """Return audit trail of all self-audit checks.
 
     Behavior:
